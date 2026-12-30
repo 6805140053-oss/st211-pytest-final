@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/37003909/README.md)
 Sabai Phyu - 6805140053
 
 ## About this repo
@@ -42,8 +41,3 @@ The other lab tests are the same as before.
     pytest
 
 Result should be 53 passed, 1 skipped and 1 xfailed. The skipped and xfailed ones are examples in lab 3.
-
-To run:
-
-    pip install -r requirements.txt
-    pytest
